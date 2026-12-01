@@ -1,0 +1,9 @@
+#!/bin/bash
+
+if [ -f "src/advent_26/$1/solution.py" ] || [ -f "src/advent_26/$1/input.txt" ]; then
+    echo "already exists"
+    exit 1
+fi
+
+cp -r src/advent_26/_template "src/advent_26/$1/"
+echo ".. done"

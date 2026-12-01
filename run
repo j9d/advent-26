@@ -1,0 +1,13 @@
+#!/bin/bash
+
+if [ -z "$1" ]; then
+    echo "not enough args"
+    exit 1
+fi
+
+if [ ! -f "src/advent_26/$1/solution.py" ]; then
+    echo "day doesn't exist"
+    exit 1
+fi
+
+uv run python "src/advent_26/$1/solution.py"
